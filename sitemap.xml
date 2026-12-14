@@ -3,10 +3,18 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://romainfrog.github.io/</loc>
-    <lastmod>2026-09-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image>
       <image:loc>https://romainfrog.github.io/social-card.png</image:loc>
       <image:title>Romain Froger — AI agent researcher</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://romainfrog.github.io/no-reset/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://romainfrog.github.io/no-reset/assets/fig1_hero.png</image:loc>
+      <image:title>No Reset: Evaluating and Training Persistent Agents on Task Sequences</image:title>
     </image:image>
   </url>
   <url>

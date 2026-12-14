@@ -5,8 +5,15 @@
     <link>https://romainfrog.github.io/</link>
     <description>Research notes on AI agents, evaluation environments, and agent benchmarks by Romain Froger.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Sep 2026 00:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0100</lastBuildDate>
     <atom:link href="https://romainfrog.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>No Reset: Evaluating and Training Persistent Agents on Task Sequences</title>
+      <link>https://romainfrog.github.io/no-reset/</link>
+      <guid isPermaLink="true">https://romainfrog.github.io/no-reset/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0100</pubDate>
+      <description>Evaluating and training AI agents in persistent sessions without resets across GAIA2 and SWE-Bench Pro, plus Sequential RL (Seq-RL).</description>
+    </item>
     <item>
       <title>OmnilingualGAIA2: Evaluating AI Agents Across Ten Languages</title>
       <link>https://romainfrog.github.io/blog/omnilingual-gaia2/</link>
