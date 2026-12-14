@@ -223,6 +223,10 @@ footer {
     height: 28px;
 }
 
+.hero-logos img[alt="Sorbonne Université"] {
+    height: 30px;
+}
+
 .hero-info .tagline {
     margin-bottom: 18px;
     color: var(--text-tertiary);
@@ -495,6 +499,72 @@ footer {
     border: 1px solid var(--border);
     border-radius: 7px;
     font-size: 13px;
+}
+
+.pub-links .cite-toggle {
+    min-height: 40px;
+    padding: 5px 12px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: none;
+    color: var(--text-secondary);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.pub-links .cite-toggle:hover,
+.pub-links .cite-toggle[aria-expanded="true"] {
+    border-color: var(--accent);
+    background: var(--accent-light);
+    color: var(--accent);
+}
+
+.pub-bibtex {
+    margin-top: 12px;
+    padding: 14px 16px;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--code-bg);
+    color: var(--text-secondary);
+    font-family: "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12px;
+    line-height: 1.55;
+}
+
+.news-list {
+    display: grid;
+    gap: 10px;
+    list-style: none;
+}
+
+.news-list li {
+    display: grid;
+    grid-template-columns: 76px 1fr;
+    gap: 14px;
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.55;
+}
+
+.news-list time {
+    padding-top: 2px;
+    color: var(--text-tertiary);
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+}
+
+.news-list a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.news-list a:hover {
+    text-decoration: underline;
 }
 
 .blog-card {

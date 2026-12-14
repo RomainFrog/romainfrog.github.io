@@ -60,7 +60,8 @@
           "jobTitle": "PhD Student",
           "affiliation": [
             {"@type": "Organization", "name": "Meta Superintelligence Labs", "url": "https://www.meta.com/superintelligence/"},
-            {"@type": "Organization", "name": "Inria", "url": "https://www.inria.fr/"}
+            {"@type": "Organization", "name": "Inria", "url": "https://www.inria.fr/"},
+            {"@type": "CollegeOrUniversity", "name": "Sorbonne Université", "url": "https://www.sorbonne-universite.fr/"}
           ],
           "alumniOf": [
             {"@type": "CollegeOrUniversity", "name": "Georgia Institute of Technology"},
@@ -105,6 +106,7 @@
                 <div class="hero-logos">
                     <img src="meta-logo.svg" alt="Meta" width="948" height="191">
                     <img src="inria-logo.svg" alt="Inria" width="300" height="88">
+                    <img src="sorbonne-logo.svg" alt="Sorbonne Université" width="190" height="77">
                 </div>
                 <div class="tagline">Building agents that work in the real world</div>
                 <div class="social-links">
@@ -162,7 +164,7 @@
         <section id="about">
             <h2 class="section-title">About</h2>
             <p class="about-text">
-                I'm a PhD student at <strong>Meta Superintelligence Labs</strong> in Paris, supervised by 
+                I'm a PhD student at <strong>Meta Superintelligence Labs</strong> in Paris and <strong>Sorbonne Université</strong>, supervised by 
                 <a href="https://scholar.google.com/citations?user=qou4P-kAAAAJ&amp;hl=fr" target="_blank" rel="noopener">Thomas Scialom</a> (Meta) and
                 <a href="https://scholar.google.com/citations?user=P7EtARsAAAAJ&amp;hl=fr&amp;oi=ao" target="_blank" rel="noopener">Djamé Seddah</a> (Inria Paris, ALMAnaCH team).
                 My research focuses on building evaluation frameworks for LLM agents — designing realistic, dynamic environments
@@ -170,13 +172,28 @@
             </p>
             <p class="about-text">
                 My work includes <a href="#publications">ARE</a>, a scalable framework for agent evaluation environments;
-                <a href="#publications">GAIA2</a>, an <strong>ICLR 2026 Oral</strong> benchmark for dynamic and asynchronous tasks; and
-                <a href="#publications">OmnilingualGAIA2</a>, which measures how agentic competence transfers beyond English.
+                <a href="#publications">GAIA2</a>, an <strong>ICLR 2026 Oral</strong> benchmark for dynamic and asynchronous tasks;
+                <a href="#publications">OmnilingualGAIA2</a>, which measures how agentic competence transfers beyond English;
+                <a href="no-reset/">No Reset</a>, which evaluates and trains persistent agents on task sequences; and
+                <a href="blog/psival/">PSIVal</a>, Meta’s North Star for evaluating personal superintelligence.
             </p>
             <p class="about-text">
                 I studied Computer Science (ML specialization) at <strong>Georgia Tech</strong> (2023–2025)
                 and Engineering in Computer Science at <strong>Université de Technologie de Compiègne</strong> (2019–2024).
             </p>
+        </section>
+
+        <!-- News -->
+        <section id="news">
+            <h2 class="section-title">News</h2>
+            <ul class="news-list">
+                <li><time datetime="2026-12">Dec 2026</time><span><a href="blog/psival/">PSIVal</a>, Meta’s North Star for evaluating personal superintelligence, is out on the Meta AI Blog.</span></li>
+                <li><time datetime="2026-12">Dec 2026</time><span><a href="no-reset/">No Reset</a>, on evaluating and training persistent agents on task sequences, is on arXiv.</span></li>
+                <li><time datetime="2026-08">Aug 2026</time><span><a href="blog/omnilingual-gaia2/">OmnilingualGAIA2</a>: preprint, dataset and blog post.</span></li>
+                <li><time datetime="2026-04">Apr 2026</time><span><a href="blog/gaia2-cli/">Gaia2-CLI</a> brings Gaia2 to agentic systems in real execution environments.</span></li>
+                <li><time datetime="2026-02">Feb 2026</time><span>The <a href="https://arxiv.org/abs/2602.11964" target="_blank" rel="noopener">Gaia2</a> paper, an ICLR 2026 Oral, is on arXiv.</span></li>
+                <li><time datetime="2025-09">Sep 2025</time><span><a href="https://huggingface.co/blog/gaia2" target="_blank" rel="noopener">ARE and Gaia2</a> are released.</span></li>
+            </ul>
         </section>
 
         <!-- Publications -->
@@ -191,7 +208,15 @@
                 <div class="pub-links">
                     <a href="https://research.meta.ai/blog/psival" target="_blank" rel="noopener">Meta AI Blog</a>
                     <a href="blog/psival/">Overview</a>
+                    <button type="button" class="cite-toggle" aria-expanded="false" aria-controls="cite-psival">BibTeX</button>
                 </div>
+<pre class="pub-bibtex" id="cite-psival" hidden><code>@misc{psival2026,
+  title={PSIVal: Measuring Personal Superintelligence Over Long Horizons},
+  author={{Meta Superintelligence Labs}},
+  howpublished={Meta AI Blog},
+  year={2026},
+  url={https://research.meta.ai/blog/psival}
+}</code></pre>
             </div>
 
             <div class="pub-card">
@@ -204,7 +229,18 @@
                     <a href="no-reset/">Project page</a>
                     <a href="https://github.com/facebookresearch/meta-agents-research-environments" target="_blank" rel="noopener">Code (ARE)</a>
                     <a href="https://github.com/RomainFrog/swebench-pro-sequential" target="_blank" rel="noopener">Code (SWE-Bench Pro)</a>
+                    <button type="button" class="cite-toggle" aria-expanded="false" aria-controls="cite-noreset">BibTeX</button>
                 </div>
+<pre class="pub-bibtex" id="cite-noreset" hidden><code>@misc{froger2026resetevaluatingtrainingpersistent,
+  title={No Reset: Evaluating and Training Persistent Agents on Task Sequences},
+  author={Romain Froger and Matteo Bettini and Th{\'e}ophile Laurent and Kavya Kopparapu
+    and Gr{\'e}goire Mialon and Amine Benhalloum and Djam{\'e} Seddah and Thomas Scialom},
+  year={2026},
+  eprint={2611.41417},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2611.41417}
+}</code></pre>
             </div>
 
             <div class="pub-card">
@@ -217,7 +253,22 @@
                     <a href="https://github.com/facebookresearch/meta-agents-research-environments" target="_blank" rel="noopener">Code</a>
                     <a href="https://huggingface.co/datasets/facebook/omnilingual-gaia2" target="_blank" rel="noopener">Dataset</a>
                     <a href="blog/omnilingual-gaia2/">Blog</a>
+                    <button type="button" class="cite-toggle" aria-expanded="false" aria-controls="cite-omnilingual">BibTeX</button>
                 </div>
+<pre class="pub-bibtex" id="cite-omnilingual" hidden><code>@misc{caciolai2026omnilingualgaia2,
+  title={OmnilingualGAIA2: Evaluating the Multilingual Gap
+    in Frontier AI Agents},
+  author={Andrea Caciolai and Pere-Lluís Huguet Cabot and
+    Chierh Cheng and Albert Ventayol-Boada and Gabriel Mejia Gonzalez
+    and Christophe Ropers and Lucas Bandarkar and Sebastian Ruder
+    and Darlene Sakakihara and Elliot Yun and Pierre Andrews
+    and Grégoire Mialon and Romain Froger and Marta R. Costa-jussà},
+  year={2026},
+  eprint={2608.08775},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2608.08775}
+}</code></pre>
             </div>
 
             <div class="pub-card">
@@ -230,7 +281,22 @@
                     <a href="https://github.com/facebookresearch/meta-agents-research-environments" target="_blank" rel="noopener">Code</a>
                     <a href="https://huggingface.co/papers/2602.11964" target="_blank" rel="noopener">Hugging Face</a>
                     <a href="https://huggingface.co/spaces/meta-agents-research-environments/leaderboard" target="_blank" rel="noopener">Leaderboard</a>
+                    <button type="button" class="cite-toggle" aria-expanded="false" aria-controls="cite-gaia2">BibTeX</button>
                 </div>
+<pre class="pub-bibtex" id="cite-gaia2" hidden><code>@misc{froger2026gaia2,
+  title={Gaia2: Benchmarking LLM Agents on Dynamic and Asynchronous Environments},
+  author={Romain Froger and Pierre Andrews and Matteo Bettini and Amar Budhiraja
+    and Ricardo Silveira Cabral and Virginie Do and Emilien Garreau
+    and Jean-Baptiste Gaya and Hugo Laurençon and Maxime Lecanu
+    and Kunal Malkan and Dheeraj Mekala and Pierre Ménard
+    and Gerard Moreno-Torres Bertran and Ulyana Piterbarg
+    and Mikhail Plekhanov and Mathieu Rita and Andrey Rusakov
+    and Vladislav Vorotilov and Mengjue Wang and Ian Yu
+    and Amine Benhalloum and Grégoire Mialon and Thomas Scialom},
+  year={2026},
+  eprint={2602.11964},
+  archivePrefix={arXiv}
+}</code></pre>
             </div>
 
             <div class="pub-card">
@@ -243,7 +309,23 @@
                     <a href="https://github.com/facebookresearch/meta-agents-research-environments" target="_blank" rel="noopener">Code</a>
                     <a href="https://huggingface.co/papers/2509.17158" target="_blank" rel="noopener">Hugging Face</a>
                     <a href="https://huggingface.co/spaces/meta-agents-research-environments/leaderboard" target="_blank" rel="noopener">Leaderboard</a>
+                    <button type="button" class="cite-toggle" aria-expanded="false" aria-controls="cite-are">BibTeX</button>
                 </div>
+<pre class="pub-bibtex" id="cite-are" hidden><code>@misc{froger2025are,
+  title={ARE: Scaling Up Agent Environments and Evaluations},
+  author={Romain Froger and Pierre Andrews and Matteo Bettini and Amar Budhiraja
+    and Ricardo Silveira Cabral and Virginie Do and Emilien Garreau
+    and Jean-Baptiste Gaya and Hugo Laurençon and Maxime Lecanu
+    and Kunal Malkan and Dheeraj Mekala and Pierre Ménard
+    and Gerard Moreno-Torres Bertran and Ulyana Piterbarg
+    and Mikhail Plekhanov and Mathieu Rita and Andrey Rusakov
+    and Vladislav Vorotilov and Mengjue Wang and Ian Yu
+    and Amine Benhalloum and Grégoire Mialon and Thomas Scialom},
+  year={2025},
+  eprint={2509.17158},
+  archivePrefix={arXiv},
+  url={https://arxiv.org/abs/2509.17158}
+}</code></pre>
             </div>
         </section>
 
@@ -330,5 +412,14 @@
             © 2026 Romain Froger
         </div>
     </footer>
+    <script>
+    document.querySelectorAll('.cite-toggle').forEach(function (button) {
+        button.addEventListener('click', function () {
+            var open = button.getAttribute('aria-expanded') === 'true';
+            button.setAttribute('aria-expanded', String(!open));
+            document.getElementById(button.getAttribute('aria-controls')).hidden = open;
+        });
+    });
+    </script>
 </body>
 </html>
