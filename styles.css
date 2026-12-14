@@ -328,6 +328,16 @@ footer {
     transform: scale(1.1);
 }
 
+.featured-post + .featured-post {
+    margin-top: 14px;
+}
+
+.featured-post.psival-featured .featured-post-bg {
+    background-image: url("blog/psival/announcement-banner.svg");
+    background-position: 100% 45%;
+    background-size: 175%;
+}
+
 .featured-post.no-reset-featured .featured-post-bg {
     background-image: url("no-reset-banner.webp");
 }
@@ -938,6 +948,13 @@ footer {
 
 .table-scroll-hint {
     display: none;
+}
+
+.leaderboard.leaderboard-compact {
+    width: 100%;
+    max-width: none;
+    margin: 24px 0;
+    transform: none;
 }
 
 .agent-quote {

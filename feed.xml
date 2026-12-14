@@ -8,6 +8,13 @@
     <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0100</lastBuildDate>
     <atom:link href="https://romainfrog.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>PSIVal: Measuring Personal Superintelligence Over Long Horizons</title>
+      <link>https://romainfrog.github.io/blog/psival/</link>
+      <guid isPermaLink="true">https://romainfrog.github.io/blog/psival/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0100</pubDate>
+      <description>Agents pursue a person’s goals over weeks or months in a simulated world. Even the strongest Muse model passes barely one run in four.</description>
+    </item>
+    <item>
       <title>No Reset: Evaluating and Training Persistent Agents on Task Sequences</title>
       <link>https://romainfrog.github.io/no-reset/</link>
       <guid isPermaLink="true">https://romainfrog.github.io/no-reset/</guid>
