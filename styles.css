@@ -333,9 +333,7 @@ footer {
 }
 
 .featured-post.psival-featured .featured-post-bg {
-    background-image: url("blog/psival/announcement-banner.svg");
-    background-position: 100% 45%;
-    background-size: 175%;
+    background-image: url("blog/psival/hero.webp");
 }
 
 .featured-post.no-reset-featured .featured-post-bg {
@@ -950,13 +948,6 @@ footer {
     display: none;
 }
 
-.leaderboard.leaderboard-compact {
-    width: 100%;
-    max-width: none;
-    margin: 24px 0;
-    transform: none;
-}
-
 .agent-quote {
     margin: 20px 0;
     padding: 16px 20px;
@@ -1215,6 +1206,16 @@ footer {
     display: block;
     width: 100%;
     margin: 0;
+    box-shadow: 0 12px 35px rgba(37, 66, 135, 0.08);
+}
+
+.article-content .figure-wide video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-alt);
     box-shadow: 0 12px 35px rgba(37, 66, 135, 0.08);
 }
 
