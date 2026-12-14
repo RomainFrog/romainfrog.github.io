@@ -333,7 +333,31 @@ footer {
 }
 
 .featured-post.psival-featured .featured-post-bg {
-    background-image: url("blog/psival/hero.webp");
+    background-image:
+        linear-gradient(90deg, rgba(8, 20, 52, 0.94) 0%, rgba(8, 20, 52, 0.8) 40%, rgba(8, 20, 52, 0.2) 75%, rgba(8, 20, 52, 0) 100%),
+        url("blog/psival/psival-hero.webp");
+    background-position: center, 0% 45%;
+    background-size: cover, 135% auto;
+    filter: none;
+    transform: none;
+}
+
+.featured-post.psival-featured .featured-post-content {
+    max-width: 60%;
+}
+
+@media (max-width: 640px) {
+    .featured-post.psival-featured .featured-post-content {
+        max-width: none;
+    }
+
+    .featured-post.psival-featured .featured-post-bg {
+        background-image:
+            linear-gradient(rgba(8, 20, 52, 0.78), rgba(8, 20, 52, 0.78)),
+            url("blog/psival/psival-hero.webp");
+        background-size: cover, cover;
+        background-position: center, center;
+    }
 }
 
 .featured-post.no-reset-featured .featured-post-bg {
